@@ -2,7 +2,7 @@ import { RestaurentData } from "../assets/RestaurentData.jsx";
 import { useEffect, useState, useRef } from "react";
 import Card from "./Card";
 import { IoRestaurant } from "react-icons/io5";
-import bg from './assets/bg.avif'
+import bg from '../assets/bg.avif'
 
 function Body() {
   const [data, setData] = useState(
