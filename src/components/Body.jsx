@@ -31,7 +31,7 @@ function Body() {
       {/* Hero Section */}
       <div
         className="h-screen bg-cover bg-center"
-        style={{ backgroundImage: "url('/src/assets/bg.avif')" }}
+        style={{ backgroundImage: `url(${bg})`}}
       >
         <div className="flex flex-col items-center justify-center h-full gap-6 text-center px-4">
           <div className="max-w-xl mt-10 sm:mt-20">
